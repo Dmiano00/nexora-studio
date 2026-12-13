@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA STUDIO</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 25px;
+      background: #090b12;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    main { max-width: 850px; margin: auto; }
+    header { margin: 35px 0; }
+    h1 { font-size: 35px; letter-spacing: 3px; }
+    .sub { color: #9ca3af; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #151925;
+      border: 1px solid #292f40;
+      border-radius: 15px;
+      padding: 22px;
+    }
+    .card h2 { font-size: 19px; }
+    .card p { color: #aab1c2; line-height: 1.5; }
+    button {
+      background: #7658ed;
+      color: white;
+      border: 0;
+      border-radius: 9px;
+      padding: 12px 17px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    footer { color: #737b8d; margin-top: 35px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="sub">CENTRO DE PRODUCCIÓN</p>
+      <h1>NEXORA STUDIO</h1>
+      <p class="sub">Tu espacio para crear contenido.</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>💡 Ideas de videos</h2>
+        <p>Encuentra temas, datos y curiosidades para NEXORA.</p>
+        <button onclick="alert('Próximamente')">Abrir</button>
+      </div>
+      <div class="card">
+        <h2>📝 Crear guiones</h2>
+        <p>Prepara narraciones y estructuras para tus videos.</p>
+        <button onclick="alert('Próximamente')">Abrir</button>
+      </div>
+      <div class="card">
+        <h2>🎬 Escenas</h2>
+        <p>Organiza las imágenes y escenas de cada video.</p>
+        <button onclick="alert('Próximamente')">Abrir</button>
+      </div>
+      <div class="card">
+        <h2>📅 Publicaciones</h2>
+        <p>Organiza los videos que tienes pendientes.</p>
+        <button onclick="alert('Próximamente')">Abrir</button>
+      </div>
+    </section>
+
+    <footer>NEXORA STUDIO · Proyecto privado</footer>
+  </main>
+</body>
+</html>
